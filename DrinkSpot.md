@@ -1,7 +1,6 @@
 colaboradores a cargo del proyecto:
 
-Alejandro Rodriguez Ibarra
-
-Betzaida Belén Castro Romero
-
-Ivan Andres Acuña Rios
+Acuña Ríos Iván Andrés
+Castro Romero Betzaida Belén
+Ortega Aparicio Kimberly
+Rodríguez Ibarra Alejandro
