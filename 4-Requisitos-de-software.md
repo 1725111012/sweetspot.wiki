@@ -1,4 +1,4 @@
-## 4.2 Catálogo de productos
+## 4.1 Catálogo de productos
 
 Función: registrar y mostrar productos
 
