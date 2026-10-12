@@ -7,3 +7,5 @@ Castro Romero Betzaida Belén
 Ortega Aparicio Kimberly 
 
 Rodríguez Ibarra Alejandro
+
+Emmanuel Andrade
