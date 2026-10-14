@@ -1,4 +1,4 @@
-## 1.1 Metas
+****## 1.1 Metas
 
 1.1.1 Que los clientes puedan conocer el catálogo de la mesa de dulces desde internet, con fotografías, sabores, presentaciones y precios, sin tener que preguntar producto por producto.
 1.1.2 Que el cliente pueda consultar las fechas disponibles y enviar su solicitud de reservación desde la página, sin depender de llamadas o mensajes en redes sociales.
