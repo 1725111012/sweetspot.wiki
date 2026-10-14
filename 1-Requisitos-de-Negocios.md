@@ -13,5 +13,9 @@ El proyecto tiene un costo bajo, porque se desarrolla con herramientas gratuitas
 ## 1.4 Impacto
 
 1.4.1 **En el negocio:** las reservas dejan de manejarse por mensajes, llamadas y notas sueltas y pasan a un solo sistema, donde el administrador ve todas las solicitudes de eventos y puede confirmarlas o rechazarlas.
-1.4.2 **En los clientes:** quien organiza un evento puede revisar productos, paquetes, precios y fechas a cualquier hora desde su celular, y sabe que su solicitud fue recibida.
+
+
+ 1.4.2 **En los clientes:** quien organiza un evento puede revisar productos, paquetes, precios y fechas a cualquier hora desde su celular, y sabe que su solicitud fue recibida.
+
+
 1.4.3 **En la forma de trabajar:** el administrador mantiene el catálogo actualizado por su cuenta, sin necesitar conocimientos técnicos, y tiene un registro organizado de los eventos.
