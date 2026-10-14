@@ -1,4 +1,4 @@
-## 4.1 Catálogo de productos
+## 5.1 Catálogo de productos
 
 Función: registrar y mostrar productos
 
@@ -25,7 +25,7 @@ Reglas a programar
 - Los productos no disponibles no aparecerán en el catálogo público.
 - Solo el administrador podrá crear, editar o eliminar productos.
 
-## 4.2 Búsqueda y filtrado
+## 5.2 Búsqueda y filtrado
 
 Función: buscar productos
 
@@ -43,7 +43,7 @@ Reglas a programar
 - Si no se selecciona una categoría, se mostrarán productos de todas las categorías.
 - Si no hay coincidencias, la página deberá mostrar un mensaje claro.
 
-## 4.3 Paquetes de mesas de dulces
+## 5.3 Paquetes de mesas de dulces
 
 Función: administrar y consultar paquetes
 
@@ -71,7 +71,7 @@ Reglas a programar
 - Solo el administrador podrá modificar los paquetes.
 - El sistema no deberá inventar ni calcular cantidades que el administrador no haya registrado.
 
-## 4.4 Consulta de disponibilidad
+## 5.4 Consulta de disponibilidad
 
 Función: consultar fechas
 
@@ -91,7 +91,7 @@ Reglas a programar
 - Las fechas bloqueadas por el administrador tampoco podrán seleccionarse.
 - Una solicitud pendiente no deberá considerarse automáticamente un evento confirmado, salvo que el negocio defina una regla
 
-## 4.5 Solicitud de contratación
+## 5.5 Solicitud de contratación
 
 Función: registrar solicitud de evento
 
@@ -123,7 +123,7 @@ Reglas a programar
 - El sistema deberá informar que enviar una solicitud no garantiza la contratación del servicio.
 - Los datos deberán guardarse de forma segura y no mostrarse públicamente.
 
-## 4.6 Inicio de sesión administrativo
+## 5.6 Inicio de sesión administrativo
 
 Función: acceder al panel administrativo
 
