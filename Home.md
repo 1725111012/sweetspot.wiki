@@ -1,1 +1,1 @@
-Welcome to the drinkspot_sd2026 wiki!
+Welcome to the sweetspot_sd2026 wiki!
