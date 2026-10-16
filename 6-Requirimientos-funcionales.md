@@ -1,1 +1,0 @@
-Requirimientos funcionales
