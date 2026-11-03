@@ -8,15 +8,6 @@ Sistema de reservación y cotización de mesas de dulces.
 [Condición / Disparador] → [Sujeto / Módulo] → [DEBE] → [Acción técnica] → [Objeto / Entidad] → [Criterio cuantitativo / Restricción]
 ```
 
-| Elemento | Descripción |
-|---|---|
-| **Condición** | Situación que va a provocar el evento. |
-| **Sujeto** | Módulo en el que se va a desarrollar. |
-| **Verbo normativo** | `debe` (indispensable). |
-| **Acción** | Lo que el sistema realiza. |
-| **Objeto** | Datos o entidad donde cae la acción. |
-| **Criterio** | Verificación o restricción que debe cumplirse. |
-
 ## Índice
 
 | Módulo | Requerimientos |
